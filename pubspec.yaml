@@ -1,0 +1,28 @@
+name: nawale_hospital_app
+description: A patient entry and billing app for Nawale Hospital with Firebase backup and dual language support.
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.18.0 <3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  firebase_core: ^2.0.0
+  firebase_auth: ^4.0.0
+  cloud_firestore: ^4.0.0
+  firebase_storage: ^11.0.0
+  image_picker: ^1.0.0
+  intl: ^0.18.0
+  flutter_localizations:
+    sdk: flutter
+  path_provider: ^2.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/lang/
